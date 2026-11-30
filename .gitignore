@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------------------
+# Private / runtime data -- NEVER commit.
+# app.log records real typed text, chat recipients and internal project names.
+# Ignore everything under data/ by default and allow-list ONLY the
+# redistributable CC-CEDICT dictionary below.
+# ---------------------------------------------------------------------------
+data/*
+!data/cedict.json.gz
+
+# English IPA table is deliberately NOT shipped: the en_UK source is a
+# GPL-3.0 derivative and must not be redistributed inside an MIT project.
+# Build it locally with ipa_builder.py (see README / NOTICE.md).
+data/en_ipa.json.gz
+data/_en_UK_raw.txt
+data/_en_US_raw.txt
+
+# Upstream source archive (download it yourself; see README)
+data/cedict.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local interpreter override for the launcher (machine-specific, never publish)
+python.local.txt
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Scratch
+*.png
+*.tmp
+*.bak

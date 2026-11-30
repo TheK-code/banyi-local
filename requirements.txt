@@ -1,0 +1,4 @@
+# Optional. Only needed for the live-typing monitor (UIA polling).
+# Without it the app still works: clipboard / selection translation, the
+# favorites window, hotkeys and the whole UI run on the Python stdlib alone.
+uiautomation>=2.0
