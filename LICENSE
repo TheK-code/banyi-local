@@ -19,13 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-SCOPE NOTE
-This license covers the source code in this repository ONLY.
-
-The dictionary data in data/cedict.json.gz is NOT covered by this license.
-It is a derivative of CC-CEDICT and is distributed under
-Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
-See NOTICE.md for attribution, source and the terms that apply to that data.
